@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.10–3.12](https://img.shields.io/badge/python-3.10--3.12-blue)
 
+![635 test runs: 332 did the job cleanly, 30 did it but changed something else, 86 said done when it wasn't, 187 failed without claiming to finish](docs/cover.svg)
+
 Agents drive real, self-hosted business apps (Invoice Ninja, Dolibarr, Odoo 17, Odoo 18) in a browser. Every
 episode starts from the same database snapshot, and afterwards the **whole database is diffed**. That gives four
 verdicts per episode instead of one:
